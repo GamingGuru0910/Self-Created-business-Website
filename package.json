@@ -1,0 +1,14 @@
+{
+  "name": "shororitu-resort-sql-server",
+  "version": "1.0.0",
+  "description": "Shororitu Resort Express + SQLite SQL Booking Database with Auto-Daily Sync",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3"
+  }
+}
